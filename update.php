@@ -3,7 +3,7 @@ include "db.php";
 
 $id = 13;
 $name  = "Joan Mirugi";
-$email = "mirugi@gmail.com";
+$email = "joan.com";
 
 
 
@@ -18,6 +18,8 @@ if ($stmt -> execute())
     echo "record updaterd successfully";
 
 $stmt->close();
+
+
 
 
 

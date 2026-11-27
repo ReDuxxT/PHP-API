@@ -40,7 +40,7 @@
 
        Name<input type="text" placeholder = "enter username" name ="username" required> <br>
        Email<input type="email" placeholder = "enter email" name ="email" required><br>
-                         <button type ="submit" >Submit</button>
+                         <button type ="submit" >Submitted</button>
             
         </div>
         

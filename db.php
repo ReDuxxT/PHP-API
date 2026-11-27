@@ -9,7 +9,7 @@ $connection = new mysqli(
 );
 
 if($connection->connect_error){
-    die("connection failed");
+    die("connection faileeed:".$connection->connect_error);
 }
 
 //echo " database connected successfully";

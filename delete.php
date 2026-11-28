@@ -13,7 +13,7 @@ $stmt->bind_param("i",$id);
 if($stmt->execute())
     echo "deleted successfully";
 $stmt->close();
-$connection->close();
+$connection->close(); // to close the connection to the database after executing the query
 
 
 

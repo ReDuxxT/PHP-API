@@ -44,7 +44,9 @@
             
         </div>
         
-        
+        <div class = "container2">
+            <a href="dashboard.php">View Students</a>
+        </div>
     </form>    
 </div>
 

@@ -6,7 +6,7 @@ $connection = new mysqli(
      "",
      "school"
 
-);
+);//
 
 if($connection->connect_error){
     die("connection faileeed:".$connection->connect_error);

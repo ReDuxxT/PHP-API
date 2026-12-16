@@ -73,7 +73,7 @@ if ($name === "") {
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     http_response_code(422);
     exit("Enter a valid email address.");
-}//
+}
 
 $stmt = $connection->prepare(
 "insert into students(name,email) values(?,?)"

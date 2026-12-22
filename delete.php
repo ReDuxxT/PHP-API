@@ -17,7 +17,7 @@ $connection->close(); // to close the connection to the database after executing
 
 
 
-//
+
 
 
 

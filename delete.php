@@ -15,7 +15,7 @@ if($stmt->execute())
 $stmt->close(); //close the statement after executing the query
 $connection->close(); // to close the connection to the database after executing the query
 
-
+//
 
 
 
